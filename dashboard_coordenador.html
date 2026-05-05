@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Painel de Controle - Coordenação</title>
+    <link rel="stylesheet" href="css/dashboard.css">
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+    <div class="layout">
+        <aside class="sidebar">
+            <h2 class="nav-logo">SENAI</h2>
+            <nav class="menu">
+                <a href="#" class="active"><i data-lucide="grid"></i> Dashboard</a>
+                <a href="#"><i data-lucide="clipboard-list"></i> Solicitações</a>
+                <a href="#"><i data-lucide="users"></i> Professores</a>
+                <a href="#"><i data-lucide="bar-chart-3"></i> Relatórios</a>
+            </nav>
+            <div class="user-profile">
+                <img src="https://ui-avatars.com/api/?name=Carlos+Albuquerque&background=E30613&color=fff" alt="User">
+                <div>
+                    <p>Carlos A.</p>
+                    <small>Coordenação</small>
+                </div>
+            </div>
+        </aside>
+        <main class="content">
+            <header class="top-bar">
+                <h3>Visão Geral</h3>
+                <div class="actions">
+                    <button class="notif-btn"><i data-lucide="bell"></i><span class="dot"></span></button>
+                </div>
+            </header>
+            <section class="stats">
+                <div class="stat-card">
+                    <p>Ausências Hoje</p>
+                    <div class="val">12 <small class="up">↑ 20%</small></div>
+                </div>
+                <div class="stat-card">
+                    <p>Pendentes</p>
+                    <div class="val warning">8</div>
+                </div>
+                <div class="stat-card urgent">
+                    <p>Sem Docente</p>
+                    <div class="val danger">3</div>
+                </div>
+            </section>
+            <section class="data-table">
+                <div class="table-header">
+                    <h4>Próximas aulas críticas</h4>
+                    <span class="badge danger">Urgente</span>
+                </div>
+                <table>
+                    <thead>
+                        <tr><th>Horário</th><th>Disciplina</th><th>Turma</th><th>Ação</th></tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>19:00</td>
+                            <td>Desenvolvimento de Sistemas</td>
+                            <td>ADS-2M</td>
+                            <td><button class="btn-table" onclick="location.href='substituicao.html'">Substituir</button></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </section>
+        </main>
+    </div>
+    <script>lucide.createIcons();</script>
+</body>
+</html>

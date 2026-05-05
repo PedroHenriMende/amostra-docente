@@ -1,0 +1,36 @@
+:root {
+    --senai-red: #E30613;
+    --text-main: #2D3748;
+    --text-muted: #718096;
+    --border: #E2E8F0;
+}
+* { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Inter', sans-serif; }
+
+.login-wrapper { display: flex; height: 100vh; }
+
+.brand-section { 
+    flex: 1.2; 
+    background: #F8F9FA url('https://www.senai.br/assets/img/bg-institucional.jpg') center/cover;
+    display: flex; align-items: center; justify-content: center;
+    position: relative;
+}
+.brand-section::before { content: ''; position: absolute; inset: 0; background: rgba(255,255,255,0.9); }
+.brand-content { position: relative; text-align: center; }
+
+.logo-senai { color: var(--senai-red); font-size: 64px; font-weight: 800; letter-spacing: -2px; }
+.app-name { font-size: 24px; color: var(--text-main); margin-top: -10px; }
+
+.form-section { flex: 0.8; background: white; display: flex; align-items: center; justify-content: center; padding: 40px; }
+.form-container { width: 100%; max-width: 400px; }
+
+.auth-tabs { display: flex; gap: 20px; border-bottom: 1px solid var(--border); margin-bottom: 40px; }
+.tab-btn { background: none; border: none; padding-bottom: 12px; color: var(--text-muted); font-weight: 600; cursor: pointer; border-bottom: 2px solid transparent; }
+.tab-btn.active { color: var(--senai-red); border-bottom-color: var(--senai-red); }
+
+.input-group { margin-bottom: 20px; }
+.input-group label { display: block; font-size: 14px; margin-bottom: 8px; font-weight: 600; }
+.input-group input { width: 100%; padding: 12px; border: 1px solid var(--border); border-radius: 4px; outline: none; transition: 0.2s; }
+.input-group input:focus { border-color: var(--senai-red); box-shadow: 0 0 0 3px rgba(227, 6, 19, 0.1); }
+
+.btn-submit { width: 100%; padding: 14px; background: var(--senai-red); color: white; border: none; border-radius: 4px; font-weight: 700; cursor: pointer; margin-top: 20px; }
+.btn-submit:hover { background: #b3050f; }

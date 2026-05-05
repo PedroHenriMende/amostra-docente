@@ -1,0 +1,72 @@
+:root {
+    --senai-red: #E30613;
+    --bg: #F8F9FA;
+    --text: #2D3748;
+    --text-light: #718096;
+    --border: #E2E8F0;
+    --success: #38A169;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Inter', sans-serif; }
+body { background: var(--bg); color: var(--text); }
+
+.app-container { padding: 40px; max-width: 1400px; margin: 0 auto; }
+
+/* HEADER */
+.header-sub { display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 30px; }
+.back-nav { display: flex; align-items: center; gap: 20px; }
+.back-nav button { background: white; border: 1px solid var(--border); padding: 10px; border-radius: 8px; cursor: pointer; }
+.urgency-alert { background: #FEE2E2; color: var(--senai-red); padding: 12px 20px; border-radius: 8px; display: flex; align-items: center; gap: 10px; font-weight: 700; }
+
+/* GRID LAYOUT */
+.sub-grid { display: grid; grid-template-columns: 350px 1fr; gap: 30px; align-items: start; }
+
+/* CARD ESQUERDA: O PROBLEMA */
+.problem-card { background: white; border: 1px solid var(--border); border-radius: 12px; padding: 30px; }
+.card-tag { background: #FFF5F5; color: var(--senai-red); font-size: 11px; font-weight: 800; padding: 4px 8px; border-radius: 4px; display: inline-block; margin-bottom: 20px; }
+.detail-item { margin-bottom: 20px; }
+.detail-item label { font-size: 12px; color: var(--text-light); font-weight: 600; text-transform: uppercase; }
+.detail-item p { font-size: 16px; font-weight: 600; margin-top: 4px; }
+.absent-info { margin-top: 40px; padding-top: 20px; border-top: 1px solid var(--border); }
+.user-mini { display: flex; align-items: center; gap: 10px; margin-top: 10px; }
+.user-mini img { width: 32px; border-radius: 50%; }
+
+/* ÁREA DIREITA: LISTA DE DOCENTES */
+.filter-bar { display: flex; justify-content: space-between; align-items: center; margin-bottom: 20px; }
+.filter-chips { display: flex; gap: 10px; }
+.chip { background: white; border: 1px solid var(--border); padding: 8px 16px; border-radius: 20px; font-size: 13px; font-weight: 600; cursor: pointer; }
+.chip.active { background: var(--senai-red); color: white; border-color: var(--senai-red); }
+
+.search-box { position: relative; }
+.search-box i { position: absolute; left: 12px; top: 10px; color: var(--text-light); width: 16px; }
+.search-box input { padding: 10px 15px 10px 40px; border: 1px solid var(--border); border-radius: 8px; width: 250px; outline: none; }
+
+/* TEACHER CARD */
+.teacher-card { 
+    background: white; 
+    border: 1px solid var(--border); 
+    border-radius: 12px; 
+    padding: 20px; 
+    margin-bottom: 15px; 
+    display: grid; 
+    grid-template-columns: 2fr 1.5fr 1fr 1fr; 
+    align-items: center; 
+    transition: 0.2s;
+}
+.teacher-card:hover { border-color: var(--senai-red); box-shadow: 0 4px 12px rgba(0,0,0,0.05); }
+
+.teacher-main { display: flex; align-items: center; gap: 15px; }
+.teacher-main img { width: 48px; height: 48px; border-radius: 50%; }
+.teacher-info h4 { font-size: 15px; }
+.teacher-info p { font-size: 13px; color: var(--text-light); }
+
+.stat small { display: block; color: var(--text-light); font-size: 11px; }
+.stat strong { font-size: 14px; }
+
+.score-circle { 
+    width: 45px; height: 45px; border-radius: 50%; border: 3px solid var(--success); 
+    display: flex; align-items: center; justify-content: center; font-weight: 800; color: var(--success); 
+}
+
+.btn-select { background: var(--senai-red); color: white; border: none; padding: 10px 20px; border-radius: 6px; font-weight: 700; cursor: pointer; transition: 0.2s; }
+.btn-select:hover { background: #b3050f; transform: translateY(-2px); }

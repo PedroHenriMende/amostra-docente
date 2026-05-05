@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Solicitar Ausência - Portal Docente</title>
+    <link rel="stylesheet" href="css/professor.css">
+</head>
+<body>
+    <div class="container-small">
+        <header class="form-header">
+            <button onclick="history.back()" class="btn-back">← Voltar</button>
+            <h2>Nova Solicitação de Ausência</h2>
+        </header>
+        <div class="card-form">
+            <div class="form-step">
+                <label>Data da Ausência</label>
+                <input type="date">
+            </div>
+            <div class="form-step">
+                <label>Justificativa Médica/Pessoal</label>
+                <select>
+                    <option>Selecione o motivo</option>
+                    <option>Consulta Médica</option>
+                    <option>Problemas Familiares</option>
+                    <option>Treinamento Externo</option>
+                </select>
+            </div>
+            <div class="form-step">
+                <label>Comprovante (Atestado)</label>
+                <div class="drop-zone" id="dropZone">
+                    <span>Arraste o arquivo ou clique aqui</span>
+                </div>
+            </div>
+            <div class="footer-actions">
+                <button class="btn-cancel">Cancelar</button>
+                <button class="btn-confirm" onclick="alert('Enviado com sucesso!')">Enviar para Coordenação</button>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

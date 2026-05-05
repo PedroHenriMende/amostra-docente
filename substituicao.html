@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Substituição Inteligente - SGE Sub</title>
+    <link rel="stylesheet" href="css/substituicao.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+    <div class="app-container">
+        <header class="header-sub">
+            <div class="back-nav">
+                <button onclick="window.location.href='dashboard_coordenador.html'"><i data-lucide="arrow-left"></i></button>
+                <div>
+                    <h1>Substituição</h1>
+                    <p>Encontre o melhor par para a aula vaga</p>
+                </div>
+            </div>
+            <div class="urgency-alert">
+                <i data-lucide="clock"></i>
+                <span>A aula inicia em 01:45h</span>
+            </div>
+        </header>
+
+        <div class="sub-grid">
+            <!-- Coluna da Esquerda: O Problema -->
+            <aside class="problem-card">
+                <div class="card-tag">AULA SEM DOCENTE</div>
+                <div class="problem-details">
+                    <div class="detail-item">
+                        <label>Disciplina</label>
+                        <p>Redes de Computadores</p>
+                    </div>
+                    <div class="detail-item">
+                        <label>Turma</label>
+                        <p>ADS-2M (Análise e Desenv. de Sistemas)</p>
+                    </div>
+                    <div class="detail-item">
+                        <label>Horário</label>
+                        <p>19:00 - 20:30 (Noite)</p>
+                    </div>
+                    <div class="detail-item">
+                        <label>Local</label>
+                        <p>Laboratório 04 - Bloco B</p>
+                    </div>
+                </div>
+                <div class="absent-info">
+                    <label>Professor Ausente</label>
+                    <div class="user-mini">
+                        <img src="https://ui-avatars.com/api/?name=Joao+Silva&background=E2E8F0" alt="Joao">
+                        <span>João da Silva</span>
+                    </div>
+                </div>
+            </aside>
+
+            <!-- Coluna da Direita: A Solução -->
+            <main class="solution-area">
+                <div class="filter-bar">
+                    <div class="filter-chips">
+                        <button class="chip active">Recomendados</button>
+                        <button class="chip">Habilitados na UC</button>
+                        <button class="chip">Disponíveis agora</button>
+                    </div>
+                    <div class="search-box">
+                        <i data-lucide="search"></i>
+                        <input type="text" placeholder="Buscar docente...">
+                    </div>
+                </div>
+
+                <div class="candidates-list">
+                    <!-- Candidato 1 -->
+                    <div class="teacher-card">
+                        <div class="teacher-main">
+                            <img src="https://ui-avatars.com/api/?name=Marcos+Vinicius&background=38A169&color=fff" alt="Avatar">
+                            <div class="teacher-info">
+                                <h4>Marcos Vinícius</h4>
+                                <p>Especialista em Redes e Infraestrutura</p>
+                            </div>
+                        </div>
+                        <div class="teacher-stats">
+                            <div class="stat">
+                                <small>Afinidade</small>
+                                <strong>95%</strong>
+                            </div>
+                            <div class="stat">
+                                <small>Carga Semanal</small>
+                                <strong>16h / 40h</strong>
+                            </div>
+                        </div>
+                        <div class="teacher-score">
+                            <div class="score-circle">96</div>
+                            <small>Score IA</small>
+                        </div>
+                        <div class="teacher-action">
+                            <button class="btn-select" onclick="confirmSub('Marcos Vinícius')">Selecionar</button>
+                        </div>
+                    </div>
+
+                    <!-- Candidato 2 -->
+                    <div class="teacher-card">
+                        <div class="teacher-main">
+                            <img src="https://ui-avatars.com/api/?name=Juliana+Pereira&background=3182CE&color=fff" alt="Avatar">
+                            <div class="teacher-info">
+                                <h4>Juliana Pereira</h4>
+                                <p>Mestre em Segurança da Informação</p>
+                            </div>
+                        </div>
+                        <div class="teacher-stats">
+                            <div class="stat">
+                                <small>Afinidade</small>
+                                <strong>90%</strong>
+                            </div>
+                            <div class="stat">
+                                <small>Carga Semanal</small>
+                                <strong>18h / 40h</strong>
+                            </div>
+                        </div>
+                        <div class="teacher-score">
+                            <div class="score-circle">92</div>
+                            <small>Score IA</small>
+                        </div>
+                        <div class="teacher-action">
+                            <button class="btn-select" onclick="confirmSub('Juliana Pereira')">Selecionar</button>
+                        </div>
+                    </div>
+                </div>
+            </main>
+        </div>
+    </div>
+
+    <script>
+        lucide.createIcons();
+        function confirmSub(name) {
+            if(confirm(`Confirmar a convocação de ${name} para esta substituição?`)) {
+                alert(`Convite enviado para ${name}. Aguardando aceite.`);
+                window.location.href = 'dashboard_coordenador.html';
+            }
+        }
+    </script>
+</body>
+</html>
